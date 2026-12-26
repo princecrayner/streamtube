@@ -20,6 +20,7 @@ export const movies: Movie[] = [
   { id: "the-general", videoId: "", title: "The General", year: 1926, duration: "1h 18m", genres: ["Action", "Comedy", "Classic"], rating: "Silent", synopsis: "An engineer chases his stolen locomotive across enemy lines during the American Civil War." },
   { id: "tears-of-steel", videoId: "R6MlUcmOul8", title: "Tears of Steel", year: 2012, duration: "12m", genres: ["Sci-Fi"], rating: "Short film", synopsis: "In a future Amsterdam, a team replays a painful memory to stop a robot uprising." },
   { id: "sintel", videoId: "eRsGyueVLvQ", title: "Sintel", year: 2010, duration: "15m", genres: ["Action", "Drama"], rating: "Short film", synopsis: "A lone young woman searches for the baby dragon she once nursed back to health." },
+  { id: "carnival-of-souls", videoId: "PASTE_ID_HERE", title: "Carnival of Souls",  year: 1962, duration: "1h 18m", genres: ["Horror", "Classic"],  rating: "Not rated", synopsis: "A church organist is haunted after a car crash." },
   { id: "big-buck-bunny", videoId: "aqz-KE-bpKQ", title: "Big Buck Bunny", year: 2008, duration: "10m", genres: ["Comedy"], rating: "Short film", synopsis: "A gentle giant rabbit turns the tables on three bullying rodents." },
 ];
 
