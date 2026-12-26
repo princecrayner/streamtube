@@ -14,7 +14,7 @@ export interface Movie {
 
 export const movies: Movie[] = [
   { id: "night-of-the-living-dead", videoId: "6pLzzqFhagk", title: "Night of the Living Dead", year: 1968, duration: "1h 36m", genres: ["Horror", "Classic"], rating: "Not rated", synopsis: "Strangers barricade themselves in a farmhouse as the recently dead rise and close in." },
-  { id: "nosferatu", videoId: "", title: "Nosferatu", year: 1922, duration: "1h 34m", genres: ["Horror", "Classic"], rating: "Silent", synopsis: "A young estate agent visits Count Orlok, whose hunger soon follows him home." },
+  { id: "LARVA-ICE-CREAM", videoId: "aki0mm9tqfQ", title: "LARVA ICE CREAM", year: 2026, duration: "1h 51m", genres: ["Comedy", "Classic"], rating: "Silent", synopsis: "" },
   { id: "his-girl-friday", videoId: "", title: "His Girl Friday", year: 1940, duration: "1h 32m", genres: ["Comedy", "Classic"], rating: "Approved", synopsis: "A newspaper editor schemes to keep his star reporter, and ex-wife, from remarrying." },
   { id: "charade", videoId: "", title: "Charade", year: 1963, duration: "1h 53m", genres: ["Drama", "Classic"], rating: "Approved", synopsis: "A widow in Paris is pursued by men hunting the fortune her husband stole." },
   { id: "the-general", videoId: "", title: "The General", year: 1926, duration: "1h 18m", genres: ["Action", "Comedy", "Classic"], rating: "Silent", synopsis: "An engineer chases his stolen locomotive across enemy lines during the American Civil War." },
